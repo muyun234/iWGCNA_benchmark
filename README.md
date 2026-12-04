@@ -73,10 +73,14 @@ apptainer --version
    cd iWGCNA-benchmark
    ```
 
-2. Download the three SIF images into `containers/` (see
-   [`containers/README.md`](containers/README.md)). To use images stored
-   elsewhere, set `CONTAINER_FILE=/absolute/path/to/image.sif` when calling a
-   launcher.
+2. Download the three Apptainer SIF images from
+   [GitHub Release v1.0.1](../../releases/tag/v1.0.1)
+   and place them in the `containers/` directory (see
+   [`containers/README.md`](containers/README.md)).
+   Due to their large file sizes, the SIF images are distributed
+   as release assets rather than tracked in the Git repository.
+   To use images stored elsewhere, set
+   `CONTAINER_FILE=/absolute/path/to/image.sif` when calling a launcher.
 
 3. Check the input matrix:
 
