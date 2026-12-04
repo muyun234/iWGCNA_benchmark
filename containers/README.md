@@ -19,11 +19,11 @@ From the repository root, run:
 ```bash
 cd containers
 
-wget https://github.com/muyun234/iWGCNA_benchmark/releases/download/v1.0.0/wgcna_noopenblas.sif
+wget https://github.com/muyun234/iWGCNA_benchmark/releases/download/v1.0.1/wgcna_noopenblas.sif
 
-wget https://github.com/muyun234/iWGCNA_benchmark/releases/download/v1.0.0/wgcna_openblas.sif
+wget https://github.com/muyun234/iWGCNA_benchmark/releases/download/v1.0.1/wgcna_openblas.sif
 
-wget https://github.com/muyun234/iWGCNA_benchmark/releases/download/v1.0.0/wgcna_pywgcna.sif
+wget https://github.com/muyun234/iWGCNA_benchmark/releases/download/v1.0.1/wgcna_pywgcna.sif
 
 cd ..
 ```
