@@ -19,8 +19,10 @@ iWGCNA-benchmark/
 │   ├── WGCNA_TPM_gene_by_sample.tsv   Input matrix: 59,526 genes × 100 ENCODE RNA-seq samples (TPM)
 │   ├── sample_manifest.tsv            ENCODE file accessions and download URLs (Table S3c)
 │   ├── SHA256SUMS                     Checksum of the input matrix
+│   ├── encode_raw/                    Downloaded ENCODE files (created by build_input_matrix.sh; not tracked)
 │   └── README.md
 ├── scripts/
+│   ├── build_input_matrix.sh          Download the ENCODE files and rebuild the input matrix
 │   ├── benchmark_wgcna_32cpus.R       WGCNA / iWGCNA benchmark (one run)
 │   └── benchmark_pywgcna_32cpus.py    PyWGCNA benchmark (one run)
 ├── run/
@@ -82,6 +84,13 @@ apptainer --version
    shasum -a 256 -c data/SHA256SUMS
    ```
 
+   To rebuild it from the original ENCODE files instead (downloads about
+   1.1 GB and checks the result against the same checksum):
+
+   ```bash
+   bash scripts/build_input_matrix.sh
+   ```
+
 4. Run the launchers one after another (not in parallel):
 
    ```bash
@@ -107,7 +116,8 @@ are deleted after each run.
 ## Data availability
 
 The input matrix was built from 100 ENCODE RNA-seq gene quantification files;
-accessions and download URLs are in `data/sample_manifest.tsv`. The container
+accessions and download URLs are in `data/sample_manifest.tsv`, and
+`scripts/build_input_matrix.sh` rebuilds the matrix from them. The container
 images and a snapshot of this repository are archived in [GigaDB / Zenodo,
 DOI to be added].
 
