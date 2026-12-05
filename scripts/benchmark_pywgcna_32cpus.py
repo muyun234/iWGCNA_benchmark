@@ -270,7 +270,7 @@ def main():
             distM=diss_tom,
             minClusterSize=MIN_MODULE_SIZE,
             deepSplit=2,
-            pamRespectsDendro=False
+            pamRespectsDendro=True
         )
 
         dynamic_colors = PyWGCNA.WGCNA.labels2colors(
